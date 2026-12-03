@@ -1,5 +1,4 @@
-f1.html | size=93465 | flv=0 | title=快手
-f2.html | size=95656 | flv=7 | title=招财纳福-快手直播
+f1.html | size=95124 | flv=7 | title=招财纳福-快手直播
     E3AYiOdbP-w_ShowAvcSdL0.flv
     E3AYiOdbP-w_ShowAvcHdL0.flv
     E3AYiOdbP-w_ShowHevcSdL0MgrAbcae.flv
