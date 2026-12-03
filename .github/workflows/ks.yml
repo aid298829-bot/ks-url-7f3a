@@ -27,8 +27,11 @@ jobs:
           python3 parse.py || true
       - name: probe
         run: |
-          UA="Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
-          curl -s -L -m 30 -o f1.html -w "f1 http=%{http_code} size=%{size_download}\n" -A "$UA" -H "Referer: https://v.kuaishou.com/" "https://v.m.chenzhongtech.com/fw/live/Z1807366046?cc=share_copylink&kpn=KUAISHOU&userId=48267453&efid=3xstdrukzz7gubs&subBiz=LIVE_STREAM" || true
+          UAM="Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+          UAP="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          U="https://v.m.chenzhongtech.com/fw/live/Z1807366046?cc=share_copylink&kpn=KUAISHOU&userId=48267453&efid=3xstdrukzz7gubs&subBiz=LIVE_STREAM"
+          curl -s -L -m 30 -o f1.html -w "f1 http=%{http_code} size=%{size_download}\n" -A "$UAM" -H "Referer: https://live.kuaishou.com/" "$U" || true
+          curl -s -L -m 30 -o f2.html -w "f2 http=%{http_code} size=%{size_download}\n" -A "$UAP" "$U" || true
           python3 probe.py || true
       - name: commit
         run: |
