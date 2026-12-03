@@ -1,8 +1,8 @@
-f1.html | size=634 | flv=0 | url=
-    head={"data":{"result":2,"liveStream":{"playUrls":{"h264":{},"hevc":{}},"url":"https://m.gifshow.com/fw/live/undefined","location":null,"type":"live","liveGuess":false,"expTag":""},"author":{"living":false,"followStatus":"UN_
+f1.html | size=2363 | flv=0 | url=
+    head={"data":{"result":400002,"jsSdkUrl":"//static.yximgs.com/udata/pkg/fe/indentity-verification.umd.f6645615.js","url":"https://captcha.zt.kuaishou.com/iframe/index.html?captchaSession=Cgp6dC5jYXB0Y2hhEpUC1HYcHE-ET6RKkgIFkz
 f2.html | size=634 | flv=0 | url=
     head={"data":{"result":2,"liveStream":{"playUrls":{"h264":{},"hevc":{}},"url":"https://m.gifshow.com/fw/live/undefined","location":null,"type":"live","liveGuess":false,"expTag":""},"author":{"living":false,"followStatus":"UN_
-f3.html | size=0 | flv=0 | url=
-    head=
-f4.html | size=59851 | flv=0 | url=
-    head=<!DOCTYPE html> <html> <head> <meta charset="UTF-8"> <!--teleport start anchor--><title data-vm-ssr="true">第N号山民-快手直播</title><meta name="keywords" content="快手,直播,游戏直播,热门游戏,高清游戏,第N号山民,3xstdrukzz7gubs" data-vm-ssr="true"><
+f3.html | size=93205 | flv=2 | url=https://tx-origin.pull.yximgs.com/gifshow/E3AYiOdbP-w_ShowAvcSdL0.flv?txSecret=e5e6dd597e309f7bdf29325cee1b38a5&txTime=6b127253&stat=5W%2BrCrtjzHyhOd1N%2BARWkOQdB%2B8pySl2oue3ibf%2B6F8nwbLFPBNp%2BjbXNIziUHYW&tsc=origin&oidc=edgeWm&sidc=206077&no_script=1&ss=s23&tfc_buyer=0
+    head=<!DOCTYPE html> <html> <head> <meta charset="UTF-8"> <!--teleport start anchor--><title data-vm-ssr="true">招财纳福-快手直播</title><meta name="keywords" content="快手,直播,游戏直播,热门游戏,高清游戏,招财纳福,Z1807366046" data-vm-ssr="true"><meta n
+f4.html | size=634 | flv=0 | url=
+    head={"data":{"result":2,"liveStream":{"playUrls":{"h264":{},"hevc":{}},"url":"https://m.gifshow.com/fw/live/undefined","location":null,"type":"live","liveGuess":false,"expTag":""},"author":{"living":false,"followStatus":"UN_
