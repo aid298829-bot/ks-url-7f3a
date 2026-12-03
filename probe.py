@@ -17,14 +17,9 @@ for f in sorted(glob.glob('f*.html')):
             break
     if not pick and flv:
         pick = flv[0]
-    blocked = ('\u8bf7\u6c42\u8fc7\u5feb' in html) or ('\u64cd\u4f5c\u592a\u5feb' in html)
-    pid = []
-    for m in re.finditer(r'"(principalId|userId|liveStreamId|authorId)"\s*:\s*"?([A-Za-z0-9_\-]{4,32})"?', blob):
-        v = m.group(1) + '=' + m.group(2)
-        if v not in pid:
-            pid.append(v)
-    out.append('%s | size=%d | blocked=%s | flv=%d | ids=%s | url=%s' % (
-        f, len(html), blocked, len(flv), ','.join(pid[:6]), pick))
+    flat = re.sub(r'\s+', ' ', html)[:220]
+    out.append('%s | size=%d | flv=%d | url=%s\n    head=%s' % (
+        f, len(html), len(flv), pick, flat))
 
 open('probe.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 print('\n'.join(out))
