@@ -13,13 +13,14 @@ for f in sorted(glob.glob('f*.html')):
     for u in re.findall(r'https?://[^"\s\\<>]+?\.flv[^"\s\\<>]*', blob):
         if u not in flv:
             flv.append(u)
-    out.append('%s | size=%d | flv=%d' % (f, len(html), len(flv)))
-    for u in flv[:10]:
+    t = re.search(r'<title[^>]*>([^<]{1,40})</title>', html)
+    out.append('%s | size=%d | playUrls=%d | flv=%d | title=%s' % (
+        f, len(html), blob.count('playUrls'), len(flv), t.group(1) if t else '-'))
+    for u in flv[:8]:
         mm = re.search(r'/gifshow/([^?]+)', u)
         out.append('    ' + (mm.group(1) if mm else u[:60]))
-    t = re.search(r'<title[^>]*>([^<]{1,40})</title>', html)
-    if t:
-        out.append('    title=' + t.group(1))
+    flat = re.sub(r'\s+', ' ', html)[:200]
+    out.append('    head=' + flat)
 
 open('probe.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 print('\n'.join(out))
