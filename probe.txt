@@ -1,4 +1,8 @@
-f1.html | size=634 | blocked=False | flv=0 | ids= | url=
-f2.html | size=634 | blocked=False | flv=0 | ids= | url=
-f3.html | size=0 | blocked=False | flv=0 | ids= | url=
-f4.html | size=59851 | blocked=False | flv=0 | ids= | url=
+f1.html | size=634 | flv=0 | url=
+    head={"data":{"result":2,"liveStream":{"playUrls":{"h264":{},"hevc":{}},"url":"https://m.gifshow.com/fw/live/undefined","location":null,"type":"live","liveGuess":false,"expTag":""},"author":{"living":false,"followStatus":"UN_
+f2.html | size=634 | flv=0 | url=
+    head={"data":{"result":2,"liveStream":{"playUrls":{"h264":{},"hevc":{}},"url":"https://m.gifshow.com/fw/live/undefined","location":null,"type":"live","liveGuess":false,"expTag":""},"author":{"living":false,"followStatus":"UN_
+f3.html | size=0 | flv=0 | url=
+    head=
+f4.html | size=59851 | flv=0 | url=
+    head=<!DOCTYPE html> <html> <head> <meta charset="UTF-8"> <!--teleport start anchor--><title data-vm-ssr="true">第N号山民-快手直播</title><meta name="keywords" content="快手,直播,游戏直播,热门游戏,高清游戏,第N号山民,3xstdrukzz7gubs" data-vm-ssr="true"><
