@@ -1,6 +1,5 @@
-f1.html | size=93448 | playUrls=0 | flv=0 | title=快手
-    head=<!doctype html> <!--ssr--> <html lang="en"> <head> <script>window.__CDN_DISPATCH__={"ug-common-cdn":["p23-plat.wskwai.com","p4-plat.wskwai.com"]}</script><script>window.kfxEnv={"channelId":"","version
-f2.html | size=95642 | playUrls=1 | flv=7 | title=招财纳福-快手直播
+f1.html | size=93465 | flv=0 | title=快手
+f2.html | size=95656 | flv=7 | title=招财纳福-快手直播
     E3AYiOdbP-w_ShowAvcSdL0.flv
     E3AYiOdbP-w_ShowAvcHdL0.flv
     E3AYiOdbP-w_ShowHevcSdL0MgrAbcae.flv
@@ -8,4 +7,4 @@ f2.html | size=95642 | playUrls=1 | flv=7 | title=招财纳福-快手直播
     E3AYiOdbP-w_ShowHevcHdL1MgrAbcae.flv
     E3AYiOdbP-w_ShowHevcFhdL2MgrAbcae.flv
     E3AYiOdbP-w_ShowHevcFhdL3MgrAbcae.flv
-    head=<!DOCTYPE html> <html> <head> <meta charset="UTF-8"> <!--teleport start anchor--><title data-vm-ssr="true">招财纳福-快手直播</title><meta name="keywords" content="快手,直播,游戏直播,热门游戏,高清游戏,招财纳福,Z1807366046" data-v
+    TITLE_OK=招财纳福-快手直播

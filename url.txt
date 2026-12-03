@@ -1,1 +1,1 @@
-https://tx-origin.pull.yximgs.com/gifshow/qjhkYFBK5B0_GameAvcHdL0.flv?txSecret=24bd10522d3362fea11671bdb8f8f7dd&txTime=6b127328&stat=EdnnB%2BYboAmiQIwnRk5UwppzuVG0uRcwtmfnq2clJwYmCpUspFvfn7hBEvu9itg5&tsc=origin&oidc=watchmen&sidc=204180&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+https://tx-origin.pull.yximgs.com/gifshow/qjhkYFBK5B0_GameAvcHdL0.flv?txSecret=b0db873993eae86b8b77e4a269d3bca4&txTime=6b127382&stat=e2pmap9hsa9HhKXUP%2FBRT7lNsna32T3GKRq3eMMXrgUG4SluMNJFBmtOtP7%2B7%2FPk&tsc=origin&oidc=watchmen&sidc=204180&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
