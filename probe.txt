@@ -1,9 +1,1 @@
-f1.html | size=95124 | flv=7 | title=招财纳福-快手直播
-    E3AYiOdbP-w_ShowAvcSdL0.flv
-    E3AYiOdbP-w_ShowAvcHdL0.flv
-    E3AYiOdbP-w_ShowHevcSdL0MgrAbcae.flv
-    E3AYiOdbP-w_ShowHevcHdL0MgrAbcae.flv
-    E3AYiOdbP-w_ShowHevcHdL1MgrAbcae.flv
-    E3AYiOdbP-w_ShowHevcFhdL2MgrAbcae.flv
-    E3AYiOdbP-w_ShowHevcFhdL3MgrAbcae.flv
-    TITLE_OK=招财纳福-快手直播
+f1.html | size=59775 | flv=0 | title=招财纳福-快手直播
