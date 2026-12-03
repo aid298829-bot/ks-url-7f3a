@@ -1,0 +1,33 @@
+name: ks
+on:
+  push:
+    paths-ignore:
+      - 'url.txt'
+  workflow_dispatch:
+  schedule:
+    - cron: '*/15 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ks
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          curl -s -m 25 -o page.html -w "http=%{http_code} size=%{size_download}\n" -A "$UA" -H "Accept-Language: zh-CN,zh;q=0.9" "https://live.kuaishou.com/u/3xkdimjzjsuws9y" || true
+          python3 parse.py || true
+      - name: commit
+        run: |
+          git config user.name "ks-bot"
+          git config user.email "ks-bot@users.noreply.github.com"
+          git add url.txt
+          git diff --staged --quiet || git commit -m "url $(date -u +%FT%TZ)"
+          git push || true
