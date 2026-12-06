@@ -1,4 +1,38 @@
-import re, glob
+import re, glob, urllib.request
+
+UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+
+
+def fetch(url, timeout=25):
+    req = urllib.request.Request(url, headers={
+        'User-Agent': UA,
+        'Accept-Language': 'zh-CN,zh;q=0.9',
+    })
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode('utf-8', 'ignore')
+
+
+def extract_flv(html):
+    blob = html.replace('\\/', '/').replace('\\u002F', '/').replace('\\u002f', '/')
+    blob = blob.replace('\\u0026', '&').replace('\\u003d', '=')
+    flv = []
+    for u in re.findall(r'https?://[^"\s\\<>]+?\.flv[^"\s\\<>]*', blob):
+        if u not in flv:
+            flv.append(u)
+    return flv
+
+
+def score(u):
+    if 'AvcHdL0' in u:
+        return 0
+    if 'HdL0' in u:
+        return 1
+    if 'Avc' in u and 'Hd' in u:
+        return 2
+    if 'Fhd' in u:
+        return 3
+    return 9
+
 
 out = []
 best = ''
@@ -40,5 +74,19 @@ if best:
     open('zhaocai.txt', 'w', encoding='utf-8').write(best + '\n')
 else:
     open('zhaocai.txt', 'w', encoding='utf-8').write('\n')
+
+# 好运常伴：直接抓直播间页，结果写进 probe.txt 的 HAOYUN= 行
+hy = ''
+try:
+    page = fetch('https://live.kuaishou.com/u/3xr67p5rp5cdnqu')
+    flv = extract_flv(page)
+    t = re.search(r'<title[^>]*>([^<]{1,40})</title>', page)
+    out.append('HAOYUN page=%d flv=%d title=%s' % (len(page), len(flv), t.group(1) if t else '-'))
+    if flv:
+        hy = sorted(flv, key=score)[0]
+except Exception as e:
+    out.append('HAOYUN error=%s' % e)
+out.append('HAOYUN=' + hy)
+
 open('probe.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 print('\n'.join(out))
