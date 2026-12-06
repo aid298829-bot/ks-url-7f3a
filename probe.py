@@ -76,6 +76,20 @@ else:
     open('zhaocai.txt', 'w', encoding='utf-8').write('\n')
 
 # 好运常伴：直接抓直播间页，结果写进 probe.txt 的 HAOYUN= 行
+def hy_score(u):
+    if 'Avc' not in u:
+        return 8          # 优先 h264，hevc 兼容性差
+    if 'FhdL3' in u:
+        return 0          # 蓝光 1080p
+    if 'FhdL' in u:
+        return 1
+    if 'Fhd' in u:
+        return 2
+    if 'AvcHdL0' in u:
+        return 3          # 超清 720p 兜底
+    return 5
+
+
 hy = ''
 try:
     page = fetch('https://live.kuaishou.com/u/3xr67p5rp5cdnqu')
@@ -83,7 +97,8 @@ try:
     t = re.search(r'<title[^>]*>([^<]{1,40})</title>', page)
     out.append('HAOYUN page=%d flv=%d title=%s' % (len(page), len(flv), t.group(1) if t else '-'))
     if flv:
-        hy = sorted(flv, key=score)[0]
+        hy = sorted(flv, key=hy_score)[0]
+        out.append('HAOYUN picked=%s' % re.sub(r'\?.*$', '', hy))
 except Exception as e:
     out.append('HAOYUN error=%s' % e)
 out.append('HAOYUN=' + hy)
