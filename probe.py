@@ -131,6 +131,20 @@ except Exception as e:
     out.append('ZHOU error=%s' % e)
 out.append('ZHOU=' + zhou)
 
+# 鹦鹉：同款抓法，结果写进 probe.txt 的 YINGWU= 行
+ying = ''
+try:
+    page = fetch('https://live.kuaishou.com/u/3x2xe9j5qiguqke')
+    flv = extract_flv(page)
+    t = re.search(r'<title[^>]*>([^<]{1,40})</title>', page)
+    out.append('YINGWU page=%d flv=%d title=%s' % (len(page), len(flv), t.group(1) if t else '-'))
+    if flv:
+        ying = sorted(flv, key=hy_score)[0]
+        out.append('YINGWU picked=%s' % re.sub(r'\?.*$', '', ying))
+except Exception as e:
+    out.append('YINGWU error=%s' % e)
+out.append('YINGWU=' + ying)
+
 open('probe.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 print('\n'.join(out))
 
