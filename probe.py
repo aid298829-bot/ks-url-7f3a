@@ -103,5 +103,20 @@ except Exception as e:
     out.append('HAOYUN error=%s' % e)
 out.append('HAOYUN=' + hy)
 
+# 珺安之若素：同款抓法，结果写进 probe.txt 的 JUAN= 行
+juan = ''
+try:
+    page = fetch('https://live.kuaishou.com/u/3xrje64sn2d5sxu')
+    flv = extract_flv(page)
+    t = re.search(r'<title[^>]*>([^<]{1,40})</title>', page)
+    out.append('JUAN page=%d flv=%d title=%s' % (len(page), len(flv), t.group(1) if t else '-'))
+    if flv:
+        juan = sorted(flv, key=hy_score)[0]
+        out.append('JUAN picked=%s' % re.sub(r'\?.*$', '', juan))
+except Exception as e:
+    out.append('JUAN error=%s' % e)
+out.append('JUAN=' + juan)
+
 open('probe.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 print('\n'.join(out))
+
