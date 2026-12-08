@@ -117,6 +117,20 @@ except Exception as e:
     out.append('JUAN error=%s' % e)
 out.append('JUAN=' + juan)
 
+# 周周啊：同款抓法，结果写进 probe.txt 的 ZHOU= 行
+zhou = ''
+try:
+    page = fetch('https://live.kuaishou.com/u/3xhnhv62rs2ux9c')
+    flv = extract_flv(page)
+    t = re.search(r'<title[^>]*>([^<]{1,40})</title>', page)
+    out.append('ZHOU page=%d flv=%d title=%s' % (len(page), len(flv), t.group(1) if t else '-'))
+    if flv:
+        zhou = sorted(flv, key=hy_score)[0]
+        out.append('ZHOU picked=%s' % re.sub(r'\?.*$', '', zhou))
+except Exception as e:
+    out.append('ZHOU error=%s' % e)
+out.append('ZHOU=' + zhou)
+
 open('probe.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 print('\n'.join(out))
 
