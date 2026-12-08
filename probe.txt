@@ -1,4 +1,7 @@
 f1.html | size=59775 | flv=0 | title=招财纳福-快手直播
-HAOYUN page=94274 flv=4 title=好运常伴-快手直播
-HAOYUN picked=https://tx-origin.pull.yximgs.com/gifshow/FQwU6rRbtqc_GameAvcFhdL3.flv
-HAOYUN=https://tx-origin.pull.yximgs.com/gifshow/FQwU6rRbtqc_GameAvcFhdL3.flv?txSecret=d48bd08bb49a7f3a1b55a7a473d298c5&txTime=6b188690&stat=NpMM2NpnP8B91ULzBjVqWNx2bRMu7V4hc%2F7qeYuSv7PfpwKEmM84UFq0TXshmsLu&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+HAOYUN page=93984 flv=4 title=好运常伴-快手直播
+HAOYUN picked=https://hw-origin.pull.yximgs.com/gifshow/FQwU6rRbtqc_GameAvcFhdL3.flv
+HAOYUN=https://hw-origin.pull.yximgs.com/gifshow/FQwU6rRbtqc_GameAvcFhdL3.flv?hwTime=6b18a43b&hwSecret=abb574ea74c0315f8a045c14a1d55824&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+JUAN page=93306 flv=2 title=珺安之若素-快手直播
+JUAN picked=https://tx-origin.pull.yximgs.com/gifshow/u6ozQvgpYyY_GameAvcFhdL3.flv
+JUAN=https://tx-origin.pull.yximgs.com/gifshow/u6ozQvgpYyY_GameAvcFhdL3.flv?txSecret=f92adbda25d89e339509257bd2f26d46&txTime=6b18a43e&stat=i9hgmtSFY%2BIBi9GPHh5zkKz7B%2F5l4x0CqJjr69VQPeK80ntSvIu9jAuLziFI8D%2FY&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
