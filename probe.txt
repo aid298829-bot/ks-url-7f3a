@@ -1,13 +1,12 @@
 f1.html | size=59775 | flv=0 | title=招财纳福-快手直播
-HAOYUN page=94274 flv=4 title=好运常伴-快手直播
-HAOYUN picked=https://tx-origin.pull.yximgs.com/gifshow/FQwU6rRbtqc_GameAvcFhdL3.flv
-HAOYUN=https://tx-origin.pull.yximgs.com/gifshow/FQwU6rRbtqc_GameAvcFhdL3.flv?txSecret=c0c30c166ec55bf430a97bab9627a706&txTime=6b193d6d&stat=%2FrrtVZcAG1EIqUIN9XhlW0xZVmR3MslSuT2DSWXQlRLol0YhopKRjZ4PeA0JgsfV&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
-JUAN page=93160 flv=2 title=珺安之若素-快手直播
-JUAN picked=https://hw-origin.pull.yximgs.com/gifshow/qcJQY-W2ZP4_GameAvcFhdL3.flv
-JUAN=https://hw-origin.pull.yximgs.com/gifshow/qcJQY-W2ZP4_GameAvcFhdL3.flv?hwTime=6b193d70&hwSecret=f295a72fcfea502233b9850546732708&tsc=origin&oidc=watchmen&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
-ZHOU page=93293 flv=2 title=周周啊-快手直播
-ZHOU picked=https://tx-origin.pull.yximgs.com/gifshow/nZqEoTY0JMA_GameAvcFhdL3.flv
-ZHOU=https://tx-origin.pull.yximgs.com/gifshow/nZqEoTY0JMA_GameAvcFhdL3.flv?txSecret=65d8e10bb7678d6483f9dc3dd9eaae26&txTime=6b193d73&stat=NUWBwjtmP3Yvz7ICPor3Dzu2C7NBrkzYFYHu7A4RegoUqgDreEpunFBoM16y2TU%2F&tsc=origin&oidc=watchmen&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
-YINGWU page=93075 flv=2 title=鹦鹉🦜-快手直播
-YINGWU picked=https://hw-origin.pull.yximgs.com/gifshow/cTB4F-ROXpw_ShowAvcHdL0.flv
-YINGWU=https://hw-origin.pull.yximgs.com/gifshow/cTB4F-ROXpw_ShowAvcHdL0.flv?hwTime=6b193d76&hwSecret=85b88e842f21bc7eaa30a911f3181fd6&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
+HAOYUN page=94290 flv=4 title=好运常伴-快手直播
+HAOYUN picked=https://tx-origin.pull.yximgs.com/gifshow/amug9c7AGQ0_GameAvcFhdL3.flv
+HAOYUN=https://tx-origin.pull.yximgs.com/gifshow/amug9c7AGQ0_GameAvcFhdL3.flv?txSecret=7e5051418cf7140024d29901c290a38d&txTime=6b19b1ec&stat=qlfjhZ1JRnblEI0vEMM%2FStKX3pfq2IBP%2BZ%2FshsIUf66A1JQOETPaK6rpO3tanIki&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+JUAN page=93162 flv=2 title=珺安之若素-快手直播
+JUAN picked=https://hw-origin.pull.yximgs.com/gifshow/YyijJwyUciI_GameAvcFhdL3.flv
+JUAN=https://hw-origin.pull.yximgs.com/gifshow/YyijJwyUciI_GameAvcFhdL3.flv?hwTime=6b19b1ee&hwSecret=886d5a00f062f7ccb0a5ea5b9f932b5e&tsc=origin&oidc=watchmen&sidc=204180&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+ZHOU page=93151 flv=2 title=周周啊-快手直播
+ZHOU picked=https://hw-origin.pull.yximgs.com/gifshow/nZqEoTY0JMA_GameAvcFhdL3.flv
+ZHOU=https://hw-origin.pull.yximgs.com/gifshow/nZqEoTY0JMA_GameAvcFhdL3.flv?hwTime=6b19b1f1&hwSecret=6e89eaeb2dbaccac9a87abc4f3e2717b&tsc=origin&oidc=watchmen&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+YINGWU page=59806 flv=0 title=鹦鹉🦜-快手直播
+YINGWU=
