@@ -1,10 +1,10 @@
 f1.html | size=59775 | flv=0 | title=招财纳福-快手直播
-HAOYUN page=94270 flv=4 title=好运常伴-快手直播
+HAOYUN page=94282 flv=4 title=好运常伴-快手直播
 HAOYUN picked=https://tx-origin.pull.yximgs.com/gifshow/bao8vRgQank_GameAvcFhdL3.flv
-HAOYUN=https://tx-origin.pull.yximgs.com/gifshow/bao8vRgQank_GameAvcFhdL3.flv?txSecret=8842b33e758a53f0e522a35fa48d8f02&txTime=6b1aebbf&stat=MNhVVmu7Hb5pFKwRO3gbR3WyTAOhtsPGGBBpRPeMnd2Gpc8m8ZVLoMxzh%2BiSupeu&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
-JUAN page=59908 flv=0 title=珺安之若素-快手直播
+HAOYUN=https://tx-origin.pull.yximgs.com/gifshow/bao8vRgQank_GameAvcFhdL3.flv?txSecret=ff1de35e5b43242cd4498723a13b20f5&txTime=6b1ba8be&stat=7vCDV57Y24%2FW2Lvw364iI82EA7h2Ig5JgJNwN5WCbe3fM5egmtHhnoVSwyVOEs%2Bp&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+JUAN page=58233 flv=0 title=快手直播
 JUAN=
-ZHOU page=59852 flv=0 title=周周啊-快手直播
+ZHOU page=58233 flv=0 title=快手直播
 ZHOU=
 YINGWU page=59806 flv=0 title=鹦鹉🦜-快手直播
 YINGWU=
