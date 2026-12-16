@@ -1,10 +1,9 @@
 f1.html | size=59775 | flv=0 | title=招财纳福-快手直播
-HAOYUN page=93381 flv=2 title=好运常伴-快手直播
-HAOYUN picked=https://tx-origin.pull.yximgs.com/gifshow/aZtoJZGO2uA_GameAvcFhdL3.flv
-HAOYUN=https://tx-origin.pull.yximgs.com/gifshow/aZtoJZGO2uA_GameAvcFhdL3.flv?txSecret=127a0d6b06aef434cc1d086c338a09e3&txTime=6b228c11&stat=uOWgVhs0xaFqV7OxvwSqEDp3OBKTW%2BgSJM0ZzJT305eqBKj%2BYYDkswQlLfRXq4fl&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+HAOYUN page=59863 flv=0 title=好运常伴-快手直播
+HAOYUN=
 JUAN page=58233 flv=0 title=快手直播
 JUAN=
-ZHOU page=58233 flv=0 title=快手直播
+ZHOU error=<urlopen error _ssl.c:1063: The handshake operation timed out>
 ZHOU=
 YINGWU page=59806 flv=0 title=鹦鹉🦜-快手直播
 YINGWU=
