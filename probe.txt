@@ -1,7 +1,7 @@
 f1.html | size=59775 | flv=0 | title=招财纳福-快手直播
-HAOYUN page=93365 flv=2 title=好运常伴-快手直播
+HAOYUN page=93371 flv=2 title=好运常伴-快手直播
 HAOYUN picked=https://tx-origin.pull.yximgs.com/gifshow/fVRyO1dk9GU_GameAvcFhdL3.flv
-HAOYUN=https://tx-origin.pull.yximgs.com/gifshow/fVRyO1dk9GU_GameAvcFhdL3.flv?txSecret=a8d749ef7c65a33fb04f54767f8a8a16&txTime=6b241bc3&stat=jikm1EBJ%2FTe3JtuQ5KfGE44uNfY3yunlDdmqVx09pNAIipyZsPsGUwmCIasBTV2x&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+HAOYUN=https://tx-origin.pull.yximgs.com/gifshow/fVRyO1dk9GU_GameAvcFhdL3.flv?txSecret=605fe3bc2e97b572cebdcc67f809b873&txTime=6b247068&stat=D%2BASD1cGN0ZrvsnkkLTv0MXciBgsSwKvEL7HUNJ6jtuljDLp1IPr%2B6VibZzXT3aF&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
 JUAN page=58233 flv=0 title=快手直播
 JUAN=
 ZHOU page=58233 flv=0 title=快手直播
