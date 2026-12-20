@@ -5,6 +5,6 @@ JUAN page=58233 flv=0 title=快手直播
 JUAN=
 ZHOU page=58233 flv=0 title=快手直播
 ZHOU=
-YINGWU page=93081 flv=2 title=鹦鹉🦜-快手直播
-YINGWU picked=https://hw-origin.pull.yximgs.com/gifshow/bdv-yJmxhiI_ShowAvcHdL0.flv
-YINGWU=https://hw-origin.pull.yximgs.com/gifshow/bdv-yJmxhiI_ShowAvcHdL0.flv?hwTime=6b284c37&hwSecret=db68a39c64d4a02df8aec56a9da397d6&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
+YINGWU page=93225 flv=2 title=鹦鹉🦜-快手直播
+YINGWU picked=https://tx-origin.pull.yximgs.com/gifshow/bdv-yJmxhiI_ShowAvcHdL0.flv
+YINGWU=https://tx-origin.pull.yximgs.com/gifshow/bdv-yJmxhiI_ShowAvcHdL0.flv?txSecret=8a2412c11ca3babf0b608cedd1b28d56&txTime=6b286ce2&stat=AS%2Fmnp4N8M04lUJmVkIufc3kcBJYHEPmr7dmyW43wAYDr41lNvH4e4XIPqsgIjJ8&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
