@@ -5,5 +5,5 @@ JUAN page=58233 flv=0 title=快手直播
 JUAN=
 ZHOU page=58233 flv=0 title=快手直播
 ZHOU=
-YINGWU page=59806 flv=0 title=鹦鹉🦜-快手直播
+YINGWU error=<urlopen error _ssl.c:1063: The handshake operation timed out>
 YINGWU=
