@@ -7,6 +7,6 @@ ZHOU page=58233 flv=0 title=快手直播
 ZHOU=
 YINGWU page=59806 flv=0 title=鹦鹉🦜-快手直播
 YINGWU=
-WEILAI page=93891 flv=4 title=未来可期丶-快手直播
-WEILAI picked=https://hw-origin.pull.yximgs.com/gifshow/Nd08jVrTZnQ_GameAvcFhdL3.flv
-WEILAI=https://hw-origin.pull.yximgs.com/gifshow/Nd08jVrTZnQ_GameAvcFhdL3.flv?hwTime=6b2e7e44&hwSecret=f509277bdc2af8670b2eff89daf4eff9&tsc=origin&oidc=watchmen&sidc=204180&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+WEILAI page=94179 flv=4 title=未来可期丶-快手直播
+WEILAI picked=https://tx-origin.pull.yximgs.com/gifshow/Nd08jVrTZnQ_GameAvcFhdL3.flv
+WEILAI=https://tx-origin.pull.yximgs.com/gifshow/Nd08jVrTZnQ_GameAvcFhdL3.flv?txSecret=8580f7dc0e63b06f4048408915ce5981&txTime=6b2e8f4c&stat=2N1cPwJEh2FHWRaEysdeOnb5vSMNKKdAsijxnPEzs5O%2Bj9mpReKLNYWOcYpWR9hh&tsc=origin&oidc=watchmen&sidc=204180&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
