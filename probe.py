@@ -145,6 +145,20 @@ except Exception as e:
     out.append('YINGWU error=%s' % e)
 out.append('YINGWU=' + ying)
 
-open('probe.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
-print('\n'.join(out))
+# 未来可期：同款抓法，结果写进 probe.txt 的 WEILAI= 行，并生成纯地址 weilai.txt
+wei = ''
+try:
+    page = fetch('https://live.kuaishou.com/u/3xkua2uwvpjqnrk')
+    flv = extract_flv(page)
+    t = re.search(r'<title[^>]*>([^<]{1,40})</title>', page)
+    out.append('WEILAI page=%d flv=%d title=%s' % (len(page), len(flv), t.group(1) if t else '-'))
+    if flv:
+        wei = sorted(flv, key=hy_score)[0]
+        out.append('WEILAI picked=%s' % re.sub(r'\?.*$', '', wei))
+except Exception as e:
+    out.append('WEILAI error=%s' % e)
+out.append('WEILAI=' + wei)
 
+open('probe.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+open('weilai.txt', 'w', encoding='utf-8').write(wei + '\n')
+print('\n'.join(out))
