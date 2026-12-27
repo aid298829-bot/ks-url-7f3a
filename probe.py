@@ -167,10 +167,10 @@ try:
     t = re.search(r'<title[^>]*>([^<]{1,40})</title>', page)
     out.append('DAXIAO page=%d flv=%d title=%s' % (len(page), len(flv), t.group(1) if t else '-'))
     if flv:
-        for u in flv:
-            mm = re.search(r'/gifshow/([^?]+)', u)
-            out.append('DAXIAO cand=' + (mm.group(1) if mm else u[:60]))
-        dx = sorted(flv, key=hy_score)[0]
+        ordered = sorted(flv, key=hy_score)
+        for i, u in enumerate(ordered):
+            out.append('DAXIAO_CAND%d=%s' % (i, u))
+        dx = ordered[0]
         out.append('DAXIAO picked=%s' % re.sub(r'\?.*$', '', dx))
 except Exception as e:
     out.append('DAXIAO error=%s' % e)
