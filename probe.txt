@@ -9,10 +9,10 @@ YINGWU page=59806 flv=0 title=鹦鹉🦜-快手直播
 YINGWU=
 WEILAI page=58233 flv=0 title=快手直播
 WEILAI=
-DAXIAO page=94087 flv=4 title=大笑三声-快手直播
-DAXIAO cand=YIQSZ19gr1I_GameAvcSdL0.flv
-DAXIAO cand=YIQSZ19gr1I_GameAvcHdL0.flv
-DAXIAO cand=YIQSZ19gr1I_GameAvcFhdL0.flv
-DAXIAO cand=YIQSZ19gr1I_GameAvcFhdL3.flv
+DAXIAO page=94111 flv=4 title=大笑三声-快手直播
+DAXIAO_CAND0=https://tx-origin.pull.yximgs.com/gifshow/YIQSZ19gr1I_GameAvcFhdL3.flv?txSecret=c2ed8e4f9aa40cbdf40eabcdcdf03400&txTime=6b326182&stat=uWFaKNXYZaua4rq0Su5C06mGALqES2u%2BYMpJEtOV4lN%2FB%2Fm7pu4rxraExPdl%2FG5D&tsc=origin&oidc=watchmen&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+DAXIAO_CAND1=https://tx-origin.pull.yximgs.com/gifshow/YIQSZ19gr1I_GameAvcFhdL0.flv?txSecret=a49b7cc9306b3d17dcc40ae58872d139&txTime=6b326182&stat=uWFaKNXYZaua4rq0Su5C06mGALqES2u%2BYMpJEtOV4lN%2FB%2Fm7pu4rxraExPdl%2FG5D&tsc=origin&oidc=watchmen&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+DAXIAO_CAND2=https://tx-origin.pull.yximgs.com/gifshow/YIQSZ19gr1I_GameAvcHdL0.flv?txSecret=57a97cd02160b1e05fe9990d7e3fd028&txTime=6b326182&stat=uWFaKNXYZaua4rq0Su5C06mGALqES2u%2BYMpJEtOV4lN%2FB%2Fm7pu4rxraExPdl%2FG5D&tsc=origin&oidc=watchmen&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+DAXIAO_CAND3=https://tx-origin.pull.yximgs.com/gifshow/YIQSZ19gr1I_GameAvcSdL0.flv?txSecret=8c2963be4486d3266440e39f5d88d29a&txTime=6b326182&stat=uWFaKNXYZaua4rq0Su5C06mGALqES2u%2BYMpJEtOV4lN%2FB%2Fm7pu4rxraExPdl%2FG5D&tsc=origin&oidc=watchmen&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
 DAXIAO picked=https://tx-origin.pull.yximgs.com/gifshow/YIQSZ19gr1I_GameAvcFhdL3.flv
-DAXIAO=https://tx-origin.pull.yximgs.com/gifshow/YIQSZ19gr1I_GameAvcFhdL3.flv?txSecret=bcad6f258dc63772c1a5391efdc2597b&txTime=6b32610c&stat=CPCLhGncSRDkBLgr%2FY3EEc3XtZAgBCyaUNeGIdOZOVodyBkwgpQCTdqEZ8BSVber&tsc=origin&oidc=watchmen&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+DAXIAO=https://tx-origin.pull.yximgs.com/gifshow/YIQSZ19gr1I_GameAvcFhdL3.flv?txSecret=c2ed8e4f9aa40cbdf40eabcdcdf03400&txTime=6b326182&stat=uWFaKNXYZaua4rq0Su5C06mGALqES2u%2BYMpJEtOV4lN%2FB%2Fm7pu4rxraExPdl%2FG5D&tsc=origin&oidc=watchmen&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
