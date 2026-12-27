@@ -159,6 +159,17 @@ except Exception as e:
     out.append('WEILAI error=%s' % e)
 out.append('WEILAI=' + wei)
 
+# 新号「大笑三声」：诊断对比两个候选主页 ID（DX1=efid, DX2=fw/live 后 ID）
+for tag, cid in [('DX1', '3xteshvfz3t9xdk'), ('DX2', '3xvk486benq6i6g')]:
+    try:
+        p = fetch('https://live.kuaishou.com/u/' + cid)
+        f = extract_flv(p)
+        tt = re.search(r'<title[^>]*>([^<]{1,40})</title>', p)
+        out.append('%s page=%d flv=%d title=%s' % (tag, len(p), len(f), tt.group(1) if tt else '-'))
+    except Exception as e:
+        out.append('%s error=%s' % (tag, e))
+
 open('probe.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 open('weilai.txt', 'w', encoding='utf-8').write(wei + '\n')
 print('\n'.join(out))
+
