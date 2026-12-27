@@ -9,5 +9,6 @@ YINGWU page=59806 flv=0 title=鹦鹉🦜-快手直播
 YINGWU=
 WEILAI page=58233 flv=0 title=快手直播
 WEILAI=
-DX1 page=59767 flv=0 title=顺其自然-快手直播
-DX2 page=93799 flv=4 title=大笑三声-快手直播
+DAXIAO page=93799 flv=4 title=大笑三声-快手直播
+DAXIAO picked=https://hw-origin.pull.yximgs.com/gifshow/YIQSZ19gr1I_GameAvcFhdL3.flv
+DAXIAO=https://hw-origin.pull.yximgs.com/gifshow/YIQSZ19gr1I_GameAvcFhdL3.flv?hwTime=6b32608a&hwSecret=18bcde7d29ed8fde668878c8715b9cc3&tsc=origin&oidc=watchmen&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
