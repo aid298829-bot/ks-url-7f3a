@@ -159,22 +159,7 @@ except Exception as e:
     out.append('WEILAI error=%s' % e)
 out.append('WEILAI=' + wei)
 
-# 大笑三声：同款抓法，写 DAXIAO= 行，并生成纯地址 daxiao.txt
-dx = ''
-try:
-    page = fetch('https://live.kuaishou.com/u/3xvk486benq6i6g')
-    flv = extract_flv(page)
-    t = re.search(r'<title[^>]*>([^<]{1,40})</title>', page)
-    out.append('DAXIAO page=%d flv=%d title=%s' % (len(page), len(flv), t.group(1) if t else '-'))
-    if flv:
-        dx = sorted(flv, key=hy_score)[0]
-        out.append('DAXIAO picked=%s' % re.sub(r'\?.*$', '', dx))
-except Exception as e:
-    out.append('DAXIAO error=%s' % e)
-out.append('DAXIAO=' + dx)
-
 open('probe.txt', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 open('weilai.txt', 'w', encoding='utf-8').write(wei + '\n')
-open('daxiao.txt', 'w', encoding='utf-8').write(dx + '\n')
 print('\n'.join(out))
 
